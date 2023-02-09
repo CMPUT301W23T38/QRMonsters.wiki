@@ -32,7 +32,7 @@ Status: | Incomplete
 
 <!--StartFragment-->
 
-US 07.01.01 | ID: 018
+US 07.01.01 | ID: 019
 -- | --
 Requirement: | As a player, I want to see game-wide high scores of all players.
 Rationale: | So I can keep track of my high score in comparison to other players
@@ -43,7 +43,7 @@ Status: | Incomplete
 
 <!--StartFragment-->
 
-US 07.02.01 | ID: 019
+US 07.02.01 | ID: 020
 -- | --
 Requirement: | As a player, I want an estimate of my ranking for the highest scoring unique QR code.
 Rationale: | I want a quantitative value corresponding to my personal QR collection relative to the player base
@@ -54,7 +54,7 @@ Status: | Incomplete
 
 <!--StartFragment-->
 
-US 08.01.01 | ID: 020
+US 08.01.01 | ID: 021
 -- | --
 Requirement: | As a player, I don’t want the actual code recorded. E.g., so I can scan and score my vaccine passport.
 Rationale: | I don't want unnecessary sensitive information stored on my account.
@@ -65,7 +65,7 @@ Status: | Incomplete
 
 <!--StartFragment-->
 
-US 08.02.01 | ID: 021
+US 08.02.01 | ID: 022
 -- | --
 Requirement: | As a player, I want to be able to decline recording geolocation for privacy reasons.
 Rationale: | I don't want unnecessary sensitive information stored on my account.
@@ -76,7 +76,7 @@ Status: | Incomplete
 
 <!--StartFragment-->
 
-US 09.01.01  | ID: 022
+US 09.01.01  | ID: 023
 -- | --
 Requirement: | As an owner, I don’t want to store big images online.
 Rationale: | I do not want to have to maintain a large and costly database
