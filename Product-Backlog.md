@@ -135,11 +135,84 @@ Status: | Incomplete
 US 02.03.01 | ID: 013
 -- | --
 Requirement: | As a player, I want to be able to browse QR codes that other players have scanned.
+Rationale: | I want to check where everybody else went to.
+Risk level: | Medium
+Story Points: | 3
+Status: | Incomplete
+<!--EndFragment-->
+
+US 02.04.01 | ID: 014
+-- | --
+Requirement: | As a player, I want to see that other players have scanned the same QR code.
 Rationale: | I want to know who come to this place before I did.
 Risk level: | Medium
 Story Points: | 3
 Status: | Incomplete
 <!--EndFragment-->
+
+US 02.05.01 | ID: 015
+-- | --
+Requirement: | As a player, I want QR codes to have a unique human readable name.
+Rationale: | I want to add a name to my QR code, it becomes mine forever.
+Risk level: | Medium
+Story Points: | 2
+Status: | Incomplete
+<!--EndFragment-->
+
+US 02.06.01 | ID: 016
+-- | --
+Requirement: | As a player, I want to see a visual representation of a QR code relatively unique to that QR code.
+Rationale: | I want to add some fancy features to my QR code to make it looks better.
+Risk level: | Low
+Story Points: | 4
+Status: | Incomplete
+<!--EndFragment-->
+
+US 04.01.01 | ID: 041
+-- | --
+Requirement: | As a player, I want a profile with a unique username and my contact information.
+Rationale: | People can memorize me quickly and find me easily.
+Risk level: | High
+Story Points: | 5
+Status: | Incomplete
+<!--EndFragment-->
+
+US 04.02.01 | ID: 042
+-- | --
+Requirement: | As a player, I do not want to log into my application using a username and password as my device can identify me.
+Rationale: | I don't want to waste time on logging in.
+Risk level: | High
+Story Points: | 5
+Status: | Incomplete
+<!--EndFragment-->
+
+US 05.01.01 | ID: 051
+-- | --
+Requirement: | As a player, I want to search for other players by username.
+Rationale: | I want to find my friend easily but don't have to meet in person and scan codes.
+Risk level: | High
+Story Points: | 4
+Status: | Incomplete
+<!--EndFragment-->
+
+US 05.02.01 | ID: 052
+-- | --
+Requirement: | As a player, I want to search for nearby QR codes by using geolocation.
+Rationale: | I want to quickly earn points and go place directly.
+Risk level: | High
+Story Points: | 5
+Status: | Incomplete
+<!--EndFragment-->
+
+US 01.01.01 | ID: 001
+-- | --
+Requirement: | 
+Rationale: | 
+Risk level: | 
+Story Points: | 
+Status: | 
+<!--EndFragment-->
+
 
 </body>
 </html>
