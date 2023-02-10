@@ -87,13 +87,59 @@ Status: | Incomplete
 
 <!--StartFragment-->
 
-US 01.01.01 | ID: 001
+US 01.05.01 | ID: 005
 -- | --
-Requirement: | 
-Rationale: | 
-Risk level: | 
-Story Points: | 
-Status: | 
+Requirement: | As a player, I want to see the sum of scores of QR codes that I have scanned.
+Rationale: | I want to compare my scores with other players.
+Risk level: | High
+Story Points: | 2
+Status: | Incomplete
 <!--EndFragment-->
+
+US 01.06.01 | ID: 006
+-- | --
+Requirement: | As a player, I want to see the total number of QR codes I have scanned.
+Rationale: | I want to compare the total number of scans I made with other players.
+Risk level: | High
+Story Points: | 2
+Status: | Incomplete
+<!--EndFragment-->
+
+US 01.07.01 | ID: 001
+-- | --
+Requirement: | As a player, I want to see other player’s profiles
+Rationale: | I want to check other players' profiles to see if I can recognize them.
+Risk level: | High
+Story Points: | 2
+Status: | Incomplete
+<!--EndFragment-->
+
+US 02.01.01 | ID: 011
+-- | --
+Requirement: | As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.
+Rationale: | So I can collect points and record the place I went to. 
+Risk level: | High
+Story Points: | 5
+Status: | Incomplete
+<!--EndFragment-->
+
+US 02.02.01 | ID: 012
+-- | --
+Requirement: | As a player, I want to be able to comment on QR codes.
+Rationale: | I can comment on QR codes so everyone else who has been here can see my comments.
+Risk level: | Medium
+Story Points: | 3
+Status: | Incomplete
+<!--EndFragment-->
+
+US 02.03.01 | ID: 013
+-- | --
+Requirement: | As a player, I want to be able to browse QR codes that other players have scanned.
+Rationale: | I want to know who come to this place before I did.
+Risk level: | Medium
+Story Points: | 3
+Status: | Incomplete
+<!--EndFragment-->
+
 </body>
 </html>
