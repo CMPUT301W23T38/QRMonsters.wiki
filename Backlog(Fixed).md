@@ -149,7 +149,7 @@ Risk level: | Low
 Story Points: | 4
 Status: | Incomplete
 <!--EndFragment-->
-
+### **Player profile**
 <!--StartFragment-->
 US 04.01.01 | ID: 017
 -- | --
