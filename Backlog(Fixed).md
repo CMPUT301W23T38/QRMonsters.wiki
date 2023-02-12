@@ -169,7 +169,7 @@ Risk level: | High
 Story Points: | 5
 Status: | Incomplete
 <!--EndFragment-->
-
+### **Searching**
 <!--StartFragment-->
 US 05.01.01 | ID: 019
 -- | --
@@ -189,9 +189,8 @@ Risk level: | High
 Story Points: | 5
 Status: | Incomplete
 <!--EndFragment-->
-
+### **Location**
 <!--StartFragment-->
-
 US 06.01.01 | ID: 021
 -- | --
 Requirement: | As a player, I want to see a map of geo-locations of nearby QR codes.
@@ -201,7 +200,7 @@ Story Points: | 5
 Status: | Incomplete
 
 <!--EndFragment-->
-
+### **Scoring**
 <!--StartFragment-->
 
 US 07.01.01 | ID: 022
@@ -223,7 +222,7 @@ Risk level: | Low
 Story Points: | 2
 Status: | Incomplete
 <!--EndFragment-->
-
+### **Privacy**
 <!--StartFragment-->
 
 US 08.01.01 | ID: 024
