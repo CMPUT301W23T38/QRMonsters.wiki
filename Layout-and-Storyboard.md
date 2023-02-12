@@ -1,3 +1,1 @@
-[Full Def Image](https://drive.google.com/file/d/1l-uto93_vzgfmLIY84KwtyAIhvc3DL-j/view)
-
-![](https://drive.google.com/uc?id=1l-uto93_vzgfmLIY84KwtyAIhvc3DL-j)
+![](https://github.com/CMPUT301W23T38/QRMonsters/blob/main/wiki_images/Part2_V1.drawio%20(1).png)
