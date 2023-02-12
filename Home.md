@@ -5,6 +5,6 @@ Welcome to the QRMonsters wiki!
 2. [Second Meeting](https://github.com/CMPUT301W23T38/QRMonsters/wiki/Second-Meeting)
 
 # Content
-* [Project Backlog](https://github.com/CMPUT301W23T38/QRMonsters/wiki/Product-BackLog)
+* [Project Backlog](https://github.com/CMPUT301W23T38/QRMonsters/wiki/Backlog(Fixed))
 * CRC Cards
 * Layout and Storyboard
