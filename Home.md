@@ -6,5 +6,5 @@ Welcome to the QRMonsters wiki!
 
 # Content
 * [Project Backlog](https://github.com/CMPUT301W23T38/QRMonsters/wiki/Backlog(Fixed))
-* CRC Cards
+* [CRC Cards](https://github.com/CMPUT301W23T38/QRMonsters/wiki/CRC-Cards)
 * Layout and Storyboard
