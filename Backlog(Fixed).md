@@ -89,7 +89,7 @@ Risk level: | High
 Story Points: | 2
 Status: | Incomplete
 <!--EndFragment-->
-
+### **Game QR Codes**
 <!--StartFragment-->
 US 02.01.01 | ID: 011
 -- | --
