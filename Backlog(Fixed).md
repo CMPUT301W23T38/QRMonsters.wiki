@@ -18,7 +18,7 @@
 * 4: high work complexity; a high amount of work; a medium level of uncertainty
 * 5: high work complexity; a high amount of work; high uncertainty
 
-## ### **Player**
+## **Player**
 
 <!--StartFragment-->
 US 01.01.01 | ID: 001
@@ -89,7 +89,7 @@ Risk level: | High
 Story Points: | 2
 Status: | Incomplete
 <!--EndFragment-->
-### **Game QR Codes**
+## **Game QR Codes**
 <!--StartFragment-->
 US 02.01.01 | ID: 011
 -- | --
@@ -149,7 +149,7 @@ Risk level: | Low
 Story Points: | 4
 Status: | Incomplete
 <!--EndFragment-->
-### **Player profile**
+## **Player profile**
 <!--StartFragment-->
 US 04.01.01 | ID: 017
 -- | --
@@ -169,7 +169,7 @@ Risk level: | High
 Story Points: | 5
 Status: | Incomplete
 <!--EndFragment-->
-### **Searching**
+## **Searching**
 <!--StartFragment-->
 US 05.01.01 | ID: 019
 -- | --
@@ -200,7 +200,7 @@ Story Points: | 5
 Status: | Incomplete
 
 <!--EndFragment-->
-### **Scoring**
+## **Scoring**
 <!--StartFragment-->
 
 US 07.01.01 | ID: 022
@@ -222,7 +222,7 @@ Risk level: | Low
 Story Points: | 2
 Status: | Incomplete
 <!--EndFragment-->
-### **Privacy**
+## **Privacy**
 <!--StartFragment-->
 
 US 08.01.01 | ID: 024
