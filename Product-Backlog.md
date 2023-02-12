@@ -204,13 +204,42 @@ Story Points: | 5
 Status: | Incomplete
 <!--EndFragment-->
 
+**Player**
+
 US 01.01.01 | ID: 001
 -- | --
-Requirement: | 
-Rationale: | 
-Risk level: | 
-Story Points: | 
-Status: | 
+Requirement: | As a player, I want to add new QR codes to my account.
+Rationale: | I want to store all QR codes I scanned and save them.
+Risk level: | High
+Story Points: | 3
+Status: | Incomplete
+<!--EndFragment-->
+
+US 01.02.01 | ID: 002
+-- | --
+Requirement: | As a player, I want to see what QR codes I have added to my account.
+Rationale: | I can check my QR codes and show it to other players.
+Risk level: | High
+Story Points: | 4
+Status: | Incomplete
+<!--EndFragment-->
+
+US 01.03.01 | ID: 003
+-- | --
+Requirement: | As a player, I want to remove QR codes from my account.
+Rationale: | Because some of those QR codes may contain same contents. I want to delete the duplicate part.
+Risk level: | High
+Story Points: | 3
+Status: | Incomplete
+<!--EndFragment-->
+
+US 01.04.01 | ID: 004
+-- | --
+Requirement: | As a player, I want to see my highest and lowest scoring QR codes.
+Rationale: | I want to analyze how the scores made of and go for the ones have higher scores.
+Risk level: | Medium
+Story Points: | 2
+Status: | Incomplete
 <!--EndFragment-->
 
 
