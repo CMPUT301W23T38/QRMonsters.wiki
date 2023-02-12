@@ -7,6 +7,6 @@ Assignation of Tasks:
 
 CRC cards: Pada Mayer and Abdullah Mohammed
 
-User Stories and Risks: Nathan Bantug, Qichen Yang, and Lingshan Zhou
+User Stories and Risks: Nathan Bantug, Qichen Yang, and Xinyao Lu
 
 Layout and Storyboard Sequence: Lifan Zheng
