@@ -189,7 +189,7 @@ Risk level: | High
 Story Points: | 5
 Status: | Incomplete
 <!--EndFragment-->
-### **Location**
+## **Location**
 <!--StartFragment-->
 US 06.01.01 | ID: 021
 -- | --
