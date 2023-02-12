@@ -21,9 +21,9 @@
 ## **Actors:**
 
 * Player: a person who plays the game
-** Explanation: We called them players, users in rationale below. They are people who use and test our app.
+* Explanation: We called them players, users in rationale below. They are people who use and test our app.
 * Owner: the entity that owns the infrastructure that the game runs on.
-** Explanation: This is the developers of the app. We decide whether the features are useful, should keep or be removed.
+* Explanation: This is the developers of the app. We decide whether the features are useful, should keep or be removed.
 
 ## **Glossary:**
 * QR Code: a scannable code, either a barcode, a QR code, or other code scannable by Zebra crossing libraries or google QR code scanning libraries.
