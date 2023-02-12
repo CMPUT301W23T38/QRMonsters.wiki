@@ -145,7 +145,7 @@ Status: | Incomplete
 US 02.05.01 | ID: 015
 -- | --
 Requirement: | As a player, I want QR codes to have a unique human readable name.
-Rationale: | I want to add a name to my QR code, it becomes mine forever.
+Rationale: | I want to be able to verbally/textually communicate a QR code I have collected
 Risk level: | Medium
 Story Points: | 2
 Status: | Incomplete
@@ -155,7 +155,7 @@ Status: | Incomplete
 US 02.06.01 | ID: 016
 -- | --
 Requirement: | As a player, I want to see a visual representation of a QR code relatively unique to that QR code.
-Rationale: | I want to add some fancy features to my QR code to make it looks better.
+Rationale: | I want a visual way to describe a QR code I have collected
 Risk level: | Low
 Story Points: | 4
 Status: | Incomplete
