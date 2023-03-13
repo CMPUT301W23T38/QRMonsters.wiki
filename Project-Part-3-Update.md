@@ -1,6 +1,6 @@
 Jamal: Made the base of the code, player and qr code objects, and player search functionalities. Created the log in page and made sure to get shared preferences working so player doesn't need to log in again on their device after registration. After the 13th will be working on inter player functions (Viewing other player profiles, viewing qr codes)
 
-Billy and xinyao: Worked on QR code scanning functionality, getting the code value, converting that code value into a hash value, and made the scoring system for the hash and returns all required data for the qr object. I did however need to help them actually transfer the qr code data to the database and add Location data to the qr codes as well.
+Billy and xinyao: Worked on QR code scanning functionality, getting the code value, converting that code value into a hash value, and made the scoring system for the hash and returns all required data for the qr object. Jose did however need to help them actually transfer the qr code data to the database and add Location data to the qr codes as well.
 
 Pada: Implemented unit testing and documentation.
 
