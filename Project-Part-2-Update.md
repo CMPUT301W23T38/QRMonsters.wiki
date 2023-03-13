@@ -6,6 +6,6 @@ Billy and xinyao: Worked on QR code scanning functionality, getting the code val
 
 Pada: Currently still implementing intent and unit testing.
 
-Lifan: Has been assigned to work on UI design, completed that part for part3 and will continue working on it afterwards before launch. Also was assigned to extract the UML data from the project, make it presentable, and revise the storyboard to better fit the current state of the app
+Lifan: Has been assigned to work on UI design, completed that part for part 3 and will continue working on it afterwards before launch. Also was assigned to extract the UML data from the project, make it presentable, and revise the storyboard to better fit the current state of the app
 
 Jose: Got location services working, can see current location via map and can locate nearby QR codes based on location as well. Helped Billy and co finalize the process of uploading qr code data to the database as well as completing the functionality to add qr codes to player accounts. Also added the functionality for player to view self account and information related to said account, seeing total score, highest qr code, lowest qr code, total number of qr codes collected, and list of qr codes collected. Adjacent to that, also added ability to remove qr codes from account and dynamically change list based on removal.
