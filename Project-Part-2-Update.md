@@ -4,7 +4,7 @@ Jamal: Made the base of the code, player and qr code objects, and player search 
 
 Billy and xinyao: Worked on QR code scanning functionality, getting the code value, converting that code value into a hash value, and made the scoring system for the hash and returns all required data for the qr object. I did however need to help them actually transfer the qr code data to the database and add Location data to the qr codes as well.
 
-Pada: Currently still implementing intent and unit testing, that was their only assignation.
+Pada: Currently still implementing intent and unit testing.
 
 Lifan: Has been assigned to work on UI design, completed that part for part3 and will continue working on it afterwards before launch. Also was assigned to extract the UML data from the project, make it presentable, and revise the storyboard to better fit the current state of the app
 
