@@ -1,3 +1,1 @@
-(Right Click and open in new Tab for Full Def Image)
-
-![Layout & Storyboard V2](https://app.diagrams.net/#G1l-uto93_vzgfmLIY84KwtyAIhvc3DL-j)
+![Part2_V2 drawio](https://user-images.githubusercontent.com/81038214/224637902-78b29f62-bb96-4924-84ee-9f0182e7d9c0.png)
