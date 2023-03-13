@@ -1,4 +1,4 @@
-Project part 2 Sprint update:
+Project part 23 Sprint update:
 
 Jamal: Made the base of the code, player and qr code objects, and player search functionalities. Created the log in page and made sure to get shared preferences working so player doesn't need to log in again on their device after registration. After the 13th will be working on inter player functions (Viewing other player profiles, viewing qr codes)
 
