@@ -8,4 +8,5 @@ Welcome to the QRMonsters wiki!
 * [Project Backlog](https://github.com/CMPUT301W23T38/QRMonsters/wiki/Backlog(Fixed))
 * [CRC Cards](https://github.com/CMPUT301W23T38/QRMonsters/wiki/CRC-Cards)
 * [Layout and Storyboard](https://github.com/CMPUT301W23T38/QRMonsters/wiki/Layout-and-Storyboard)
+* [UML](https://github.com/CMPUT301W23T38/QRMonsters/wiki/UML)
 * [Project Part 2 Report](https://github.com/CMPUT301W23T38/QRMonsters/wiki/Project-Part-2-Update)
