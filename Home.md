@@ -4,6 +4,7 @@ Welcome to the QRMonsters wiki!
 1. [First Meeting](https://github.com/CMPUT301W23T38/QRMonsters/wiki/First-meeting)
 2. [Second Meeting](https://github.com/CMPUT301W23T38/QRMonsters/wiki/Second-Meeting)
 3. [Third Meeting](https://github.com/CMPUT301W23T38/QRMonsters/wiki/Third-Meeting-(2023-03-14))
+4. [Fourth Meeting](https://github.com/CMPUT301W23T38/QRMonsters/wiki/Fourth-Meeting)
 
 # Content
 * [Project Backlog](https://github.com/CMPUT301W23T38/QRMonsters/wiki/Backlog(Fixed))
