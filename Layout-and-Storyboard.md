@@ -1,1 +1,1 @@
-![Part2_V2 drawio](https://user-images.githubusercontent.com/81038214/224637902-78b29f62-bb96-4924-84ee-9f0182e7d9c0.png)
+![Part2_V2 drawio](https://user-images.githubusercontent.com/81038214/229623327-b8eda88e-4ea1-439a-9f85-f602896afa31.png)
